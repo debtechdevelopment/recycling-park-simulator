@@ -128,6 +128,60 @@
   @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
   @media (max-width:520px){.steps{grid-template-columns:1fr}}
 
+  /* install guide */
+  .guide{list-style:none;padding:0;margin:44px 0 0;counter-reset:g;display:grid;gap:22px}
+  .g-step{counter-increment:g;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+  .g-text h3{display:flex;align-items:center;gap:14px;font-size:1.6rem}
+  .g-text h3::before{content:counter(g);flex:none;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#1b1205;display:grid;place-items:center;font:800 1.4rem "Barlow Condensed",sans-serif}
+  .g-text p{color:var(--muted);margin:12px 0 0}
+  .g-text p b{color:var(--text)}
+  .g-step>*{min-width:0}
+  .g-text p{overflow-wrap:anywhere}
+  .g-tip{font-size:.92rem;padding:10px 14px;border-left:3px solid var(--green);background:rgba(47,166,90,.08);border-radius:0 8px 8px 0}
+  .g-btn{margin-top:18px}
+  @media (max-width:860px){.g-step{grid-template-columns:1fr;gap:24px;padding:22px}}
+  .mock-shot{margin:0}
+  /* illustrations (Windows-like, simplified) */
+  .mock{font:13px/1.4 "Segoe UI",system-ui,sans-serif;color:#1c1c1c;display:flex;justify-content:center}
+  .win{width:100%;max-width:460px;background:#f6f7f9;border-radius:10px;overflow:hidden;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);position:relative;padding-bottom:10px}
+  .win-bar{display:flex;align-items:center;gap:8px;background:#e7eaee;padding:9px 12px;font-weight:600;font-size:12px;margin-bottom:8px}
+  .win-bar span{margin-right:auto}
+  .win-bar i{width:10px;height:10px;border-radius:2px;border:1.5px solid #8a9099}
+  .dl-row{display:flex;gap:12px;align-items:center;padding:8px 14px}
+  .dl-info{min-width:0;flex:1}
+  .dl-info b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .dl-info span{color:#5d6670;font-size:12px}
+  .dl-bar{height:4px;background:#d8dde3;border-radius:2px;margin-top:6px}
+  .dl-bar div{height:100%;width:100%;background:#2fa65a;border-radius:2px}
+  .dl-link{margin:4px 14px 0 62px;color:#0b63c5;font-weight:600}
+  .ico-zip{flex:none;width:36px;height:44px;border-radius:4px;background:linear-gradient(#f2c94c,#e0a92a);position:relative}
+  .ico-zip::after{content:"";position:absolute;left:15px;top:4px;width:6px;height:22px;background:repeating-linear-gradient(#6b4e10 0 3px,transparent 3px 6px)}
+  .ico-zip.sm{width:18px;height:22px}
+  .ico-zip.sm::after{left:7px;top:2px;width:4px;height:11px;background:repeating-linear-gradient(#6b4e10 0 2px,transparent 2px 4px)}
+  .ico-folder{flex:none;width:20px;height:15px;background:#f2c94c;border-radius:2px 3px 3px 3px;position:relative}
+  .ico-folder::before{content:"";position:absolute;left:0;top:-3px;width:8px;height:4px;background:#e0a92a;border-radius:2px 2px 0 0}
+  .ico-file{flex:none;width:16px;height:20px;background:#fff;border:1.5px solid #9aa3ad;border-radius:2px}
+  .file{display:flex;align-items:center;gap:10px;padding:6px 14px;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .file img{width:20px;height:20px;border-radius:4px}
+  .file.sel{background:#cfe3fb;outline:1px solid #8bbcf2}
+  .file.dim{color:#6b737c}
+  .file.sel{overflow:visible}
+  .file .cursor{right:auto;left:230px;bottom:-14px}
+  .ctx{position:relative;margin:4px 0 0 90px;width:220px;background:#fff;border-radius:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);padding:5px}
+  .ctx div{padding:6px 12px;border-radius:5px;position:relative}
+  .ctx .hl{background:#e3ecf9;font-weight:600}
+  .ctx .sep{height:1px;padding:0;margin:4px 6px;background:#e3e6ea}
+  .ss{width:100%;max-width:460px;background:#0f62ad;color:#fff;padding:22px 24px 20px;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);position:relative;border-radius:4px}
+  .ss-x{position:absolute;right:14px;top:10px;font-size:13px;opacity:.85}
+  .ss-title{font-size:21px;font-weight:300;margin:6px 0 12px;line-height:1.2}
+  .ss p{margin:0 0 12px;font-size:12.5px;opacity:.95}
+  .ss-meta{font-size:12.5px}
+  .ss-link{display:inline-block;text-decoration:underline;font-size:12.5px;position:relative;padding:2px 4px;margin-left:-4px}
+  .ss-btns{display:flex;justify-content:flex-end;gap:8px;margin-top:22px}
+  .ss-btn{border:2px solid rgba(255,255,255,.9);padding:6px 16px;font-size:12.5px;position:relative}
+  .hl-ring{box-shadow:0 0 0 3px #ff9a1f,0 0 0 7px rgba(255,154,31,.35);border-radius:3px}
+  .cursor{position:absolute;right:-14px;bottom:-16px;width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-6.5 1 3.8 7.2-2.6 1.3-3.8-7.2L5 20z' fill='white' stroke='black' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+
   /* faq */
   details{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-top:12px;padding:0 22px}
   summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -362,14 +416,115 @@
 <section id="installeren">
   <div class="wrap">
     <div class="eyebrow">Installeren</div>
-    <h2>In vier stappen aan het werk</h2>
-    <ol class="steps">
-      <li><h3>Downloaden</h3><p>Klik op <b>Download voor Windows</b> en bewaar het ZIP-bestand.</p></li>
-      <li><h3>Uitpakken</h3><p>Rechtsklik op het bestand → <b>Alles uitpakken</b>. Kies een map, bv. je bureaublad.</p></li>
-      <li><h3>Starten</h3><p>Open de map <b>Recycling Park Simulator</b> en dubbelklik op <b>Recycling Park Simulator.exe</b>.</p></li>
-      <li><h3>Dienst starten</h3><p>Kies <b>Dienst starten</b> in het hoofdmenu en prik in aan de prikklok in het kantoor.</p></li>
+    <h2>Zo download en start je de demo</h2>
+    <p class="lead">Je hoeft niets te installeren: downloaden, uitpakken en spelen. Volg deze stappen, dan ben je binnen twee minuten aan het werk.</p>
+
+    <ol class="guide">
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Download de demo</h3>
+          <p>Klik op de groene knop <b>Download voor Windows</b>. Je browser bewaart het bestand <b>RecyclingParkSimulator_EarlyAccess_Demo_v1.0.0.zip</b> (95 MB) in je map <b>Downloads</b>.</p>
+          <p class="g-tip">Zegt je browser dat het bestand <i>"niet vaak gedownload"</i> wordt? Klik dan op de drie puntjes <b>…</b> naast de melding en kies <b>Behouden</b>.</p>
+          <a class="btn btn-green g-btn" href="https://pub-8dbf0d9067cb4920a548c1fb6bc6fbce.r2.dev/RecyclingParkSimulator_EarlyAccess_Demo_v1.0.0.zip" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            <span>Download voor Windows<small>Versie 1.0.0 · ZIP · 95 MB</small></span>
+          </a>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="win">
+            <div class="win-bar"><span>Downloads</span><i></i><i></i><i></i></div>
+            <div class="dl-row">
+              <div class="ico-zip"></div>
+              <div class="dl-info"><b>RecyclingParkSimulator_EarlyAccess_Demo_v1.0.0.zip</b><span>95,2 MB · Voltooid</span><div class="dl-bar"><div></div></div></div>
+            </div>
+            <div class="dl-link">Map openen</div>
+          </div>
+        </div>
+      </li>
+
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Pak het ZIP-bestand uit</h3>
+          <p>Open je map <b>Downloads</b>, klik met de <b>rechtermuisknop</b> op het ZIP-bestand en kies <b>Alles uitpakken…</b>. Kies waar de game mag komen (bv. je bureaublad) en klik op <b>Uitpakken</b>.</p>
+          <p class="g-tip">Start de game <b>niet</b> door gewoon in het ZIP-bestand te dubbelklikken. Dan werkt ze niet goed. Eerst uitpakken!</p>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="win">
+            <div class="win-bar"><span>Downloads</span><i></i><i></i><i></i></div>
+            <div class="file sel"><div class="ico-zip sm"></div>RecyclingParkSimulator_EarlyAccess_Demo_v1.0.0.zip</div>
+            <div class="ctx">
+              <div>Openen</div>
+              <div class="hl">Alles uitpakken…<span class="cursor"></span></div>
+              <div>Vastmaken aan Start</div>
+              <div class="sep"></div>
+              <div>Kopiëren</div>
+              <div>Eigenschappen</div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Start de game</h3>
+          <p>Open de uitgepakte map <b>Recycling Park Simulator</b> en dubbelklik op <b>Recycling Park Simulator.exe</b>, het bestand met het groene recyclage-icoon.</p>
+          <p class="g-tip">Handig: klik met de rechtermuisknop op het .exe-bestand → <b>Meer opties weergeven</b> → <b>Snelkoppeling maken</b> en zet die op je bureaublad.</p>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="win">
+            <div class="win-bar"><span>Recycling Park Simulator</span><i></i><i></i><i></i></div>
+            <div class="file"><div class="ico-folder"></div>D3D12</div>
+            <div class="file"><div class="ico-folder"></div>MonoBleedingEdge</div>
+            <div class="file"><div class="ico-folder"></div>Recycling Park Simulator_Data</div>
+            <div class="file sel"><img src="img/icon.png" alt="">Recycling Park Simulator.exe<span class="cursor"></span></div>
+            <div class="file dim"><div class="ico-file"></div>UnityCrashHandler64.exe</div>
+            <div class="file dim"><div class="ico-file"></div>UnityPlayer.dll</div>
+          </div>
+        </div>
+      </li>
+
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Blauw venster? Klik op "Meer informatie"</h3>
+          <p>De eerste keer toont Windows waarschijnlijk een blauw venster: <b>"Windows heeft uw pc beschermd"</b>. Geen paniek: dat komt omdat de demo nog niet digitaal ondertekend is, waardoor Windows het programma nog niet kent. Klik op de kleine link <b>Meer informatie</b>.</p>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="ss">
+            <div class="ss-x">✕</div>
+            <div class="ss-title">Windows heeft uw pc beschermd</div>
+            <p>Microsoft Defender SmartScreen heeft voorkomen dat een niet-herkende app werd gestart. Het uitvoeren van deze app kan een risico vormen voor uw pc.</p>
+            <div class="ss-link hl-ring">Meer informatie<span class="cursor"></span></div>
+            <div class="ss-btns"><span class="ss-btn">Niet uitvoeren</span></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Klik op "Toch uitvoeren"</h3>
+          <p>Er verschijnt nu een extra knop. Je ziet de naam van de app (<b>Recycling Park Simulator.exe</b>) en <i>Onbekende uitgever</i>. Klik op <b>Toch uitvoeren</b>. Dit hoef je maar één keer te doen: daarna start de game meteen.</p>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="ss">
+            <div class="ss-x">✕</div>
+            <div class="ss-title">Windows heeft uw pc beschermd</div>
+            <p>Microsoft Defender SmartScreen heeft voorkomen dat een niet-herkende app werd gestart. Het uitvoeren van deze app kan een risico vormen voor uw pc.</p>
+            <p class="ss-meta">App: &nbsp;Recycling Park Simulator.exe<br>Uitgever: &nbsp;Onbekende uitgever</p>
+            <div class="ss-btns"><span class="ss-btn hl-ring">Toch uitvoeren<span class="cursor"></span></span><span class="ss-btn">Niet uitvoeren</span></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="g-step">
+        <div class="g-text">
+          <h3>Start je eerste dienst</h3>
+          <p>Kies <b>Dienst starten</b> in het hoofdmenu. Wandel naar het kantoor en prik in aan de prikklok (<kbd>E</kbd>). Het park gaat open en de eerste bezoekers rijden binnen. Veel plezier!</p>
+        </div>
+        <a class="shot mock-shot" href="img/hero.jpg"><img src="img/hero.jpg" alt="Hoofdmenu van Recycling Park Simulator met de knop Dienst starten" loading="lazy"></a>
+      </li>
     </ol>
-    <div class="note"><b>Melding "Windows heeft uw pc beschermd"?</b> De demo is nog niet digitaal ondertekend, dus Windows SmartScreen kent het programma niet. Klik op <b>Meer informatie</b> en dan op <b>Toch uitvoeren</b>. Start de game niet vanuit het ZIP-bestand zelf, maar pak het eerst uit.</div>
+
+    <div class="note"><b>Is het veilig?</b> Ja. De melding verschijnt bij elke nieuwe game of app van een kleine ontwikkelaar die (nog) geen duur certificaat heeft. De game installeert niets, heeft geen internet nodig en bewaart alleen je savegame in je eigen gebruikersmap. Werkt het niet? Kijk dan bij de <a href="#faq">vragen hieronder</a>.</div>
   </div>
 </section>
 
